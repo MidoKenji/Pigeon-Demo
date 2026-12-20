@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bo0lprq3pvh0r"]
+
+[ext_resource type="Texture2D" uid="uid://bvuxyrk5l6mb8" path="res://trenchbroom/textures/trevtextures/ConcreteFloor-Hazard-Full-01_64.png" id="1_b1ewr"]
+
+[resource]
+albedo_texture = ExtResource("1_b1ewr")
+metallic_specular = 0.0
+texture_filter = 2

@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dk48u10agb4dw"]
+
+[ext_resource type="Texture2D" uid="uid://b2nlnsqsfuapt" path="res://trenchbroom/textures/trevtextures/CorrugatedMetalPanel-01V_64.png" id="1_e70kv"]
+
+[resource]
+albedo_texture = ExtResource("1_e70kv")
+metallic_specular = 0.0
+texture_filter = 2
