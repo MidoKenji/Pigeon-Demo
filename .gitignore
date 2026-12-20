@@ -1,0 +1,32 @@
+# Godot 4
+.godot/
+/android/
+
+# Builds and exports
+export_presets.cfg
+*.exe
+*.pck
+/build/
+/export/
+
+# Speech models (large; see note below)
+ggml-*.bin
+/models/
+
+# Your own voice test recordings
+/recordings/
+*.wav
+
+# Blender backups
+*.blend1
+*.blend2
+
+# TrenchBroom autosaves (check where yours land)
+autosave/
+
+# OS and editor junk
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
